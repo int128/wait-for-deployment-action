@@ -44,17 +44,17 @@ jobs:
       app2: ${{ steps.app2.outputs.id }}
       app3: ${{ steps.app3.outputs.id }}
     steps:
-      - uses: int128/deployment-action@0a147e20fa7fb35f8db4844ff582b483e7423941 # v1.83.0
+      - uses: int128/deployment-action@539ce4a59714b2191797665cd630ce1745674650 # v1.84.0
         id: app1
         with:
           environment-suffix: /app1
           task: task1
-      - uses: int128/deployment-action@0a147e20fa7fb35f8db4844ff582b483e7423941 # v1.83.0
+      - uses: int128/deployment-action@539ce4a59714b2191797665cd630ce1745674650 # v1.84.0
         id: app2
         with:
           environment-suffix: /app2
           task: task2
-      - uses: int128/deployment-action@0a147e20fa7fb35f8db4844ff582b483e7423941 # v1.83.0
+      - uses: int128/deployment-action@539ce4a59714b2191797665cd630ce1745674650 # v1.84.0
         id: app3
         with:
           environment-suffix: /app3
